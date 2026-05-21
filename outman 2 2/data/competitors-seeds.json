@@ -1,0 +1,150 @@
+[
+  {
+    "id": "xhs_beauty_01",
+    "platform": "小红书",
+    "name": "成分学家精鉴姐Biohacking",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5575752f3397db4693e7e218",
+    "redId": "Aurelia",
+    "followers": 12000,
+    "engagementRate": 8.2,
+    "tags": ["成分党", "测评", "抗老"],
+    "categories": ["beauty"]
+  },
+  {
+    "id": "xhs_beauty_02",
+    "platform": "小红书",
+    "name": "董小眨",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5694107c4775a72ed07a8907",
+    "redId": "zha1234",
+    "followers": 15000,
+    "engagementRate": 7.8,
+    "tags": ["敏感肌", "护肤", "直播"],
+    "categories": ["beauty"]
+  },
+  {
+    "id": "xhs_beauty_03",
+    "platform": "小红书",
+    "name": "冬瓜皮薇薇",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/561a9a33589446783766a987",
+    "redId": "petite_vv",
+    "followers": 18000,
+    "engagementRate": 9.1,
+    "tags": ["成分", "抗老", "熟龄肌"],
+    "categories": ["beauty"]
+  },
+  {
+    "id": "xhs_beauty_04",
+    "platform": "小红书",
+    "name": "知妆汇",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5fa75c8c00000000010030e8",
+    "redId": "1020421087",
+    "followers": 22000,
+    "engagementRate": 6.5,
+    "tags": ["成分分析", "科普", "课程"],
+    "categories": ["beauty"]
+  },
+  {
+    "id": "xhs_beauty_05",
+    "platform": "小红书",
+    "name": "美妆情报局",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/574ebe0d82ec3959ea9521fc",
+    "followers": 35000,
+    "engagementRate": 7.2,
+    "tags": ["美妆", "资讯", "种草"],
+    "categories": ["beauty", "general"]
+  },
+  {
+    "id": "xhs_fashion_01",
+    "platform": "小红书",
+    "name": "Ada的穿搭美学",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/644bd467000000001f03341d",
+    "followers": 12000,
+    "engagementRate": 7.4,
+    "tags": ["穿搭", "形象", "风格"],
+    "categories": ["fashion"]
+  },
+  {
+    "id": "xhs_fashion_02",
+    "platform": "小红书",
+    "name": "极简穿搭日志",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5403fec2b4c4d61f8959b2ee",
+    "followers": 28000,
+    "engagementRate": 8.0,
+    "tags": ["极简", "胶囊衣橱", "基础款"],
+    "categories": ["fashion"]
+  },
+  {
+    "id": "xhs_fashion_03",
+    "platform": "小红书",
+    "name": "Fashion穿搭星球",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/6126533c000000002002cc96",
+    "followers": 19000,
+    "engagementRate": 6.9,
+    "tags": ["明星同款", "穿搭", "综艺"],
+    "categories": ["fashion", "luxury"]
+  },
+  {
+    "id": "xhs_fashion_04",
+    "platform": "小红书",
+    "name": "Fashion穿搭笔记",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5be6eda62698c3000127b655",
+    "followers": 24000,
+    "engagementRate": 7.1,
+    "tags": ["穿搭", "明星", "同款"],
+    "categories": ["fashion"]
+  },
+  {
+    "id": "xhs_fashion_05",
+    "platform": "小红书",
+    "name": "小U穿什么",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5e0420b600000000010005d1",
+    "followers": 16000,
+    "engagementRate": 8.5,
+    "tags": ["梨形身材", "通勤", "直播"],
+    "categories": ["fashion"]
+  },
+  {
+    "id": "xhs_home_01",
+    "platform": "小红书",
+    "name": "逆时针",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5a62aa0611be1066afbb30ae",
+    "redId": "499610880",
+    "followers": 14000,
+    "engagementRate": 7.3,
+    "tags": ["家居", "收纳", "极简"],
+    "categories": ["home"]
+  },
+  {
+    "id": "xhs_home_02",
+    "platform": "小红书",
+    "name": "上藻设计",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/569a21ffb8c8b46dc160694c",
+    "redId": "111445119",
+    "followers": 8000,
+    "engagementRate": 6.8,
+    "tags": ["收纳", "设计", "日式"],
+    "categories": ["home"]
+  },
+  {
+    "id": "xhs_home_03",
+    "platform": "小红书",
+    "name": "王执着",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/6298392d000000002102a66f",
+    "redId": "4140685691",
+    "followers": 16000,
+    "engagementRate": 7.6,
+    "tags": ["自装", "小户型", "收纳"],
+    "categories": ["home"]
+  },
+  {
+    "id": "xhs_home_04",
+    "platform": "小红书",
+    "name": "享赋家装收纳局改专家",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/620b296100000000100057c6",
+    "redId": "1352999084",
+    "followers": 11000,
+    "engagementRate": 6.4,
+    "tags": ["家装", "厨房收纳", "改造"],
+    "categories": ["home", "general"]
+  }
+]
